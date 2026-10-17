@@ -46,7 +46,8 @@ export function pagerank(matrix: number[][], damping = 0.85, iterations = 100, t
         continue;
       }
       for (let i = 0; i < n; i++) {
-        if (matrix[j][i]) next[i] += (damping * scores[j] * matrix[j][i]) / outSum[j];
+        const w = matrix[j]![i]!;
+        if (w) next[i] += (damping * scores[j] * w) / outSum[j]!;
       }
     }
     const delta = next.reduce((s, v, i) => s + Math.abs(v - scores[i]), 0);
@@ -81,9 +82,9 @@ export function textRankSummarize(text: string, length: SummaryLength): Extracti
   const matrix = Array.from({ length: n }, () => new Array(n).fill(0));
   for (let i = 0; i < n; i++)
     for (let j = i + 1; j < n; j++) {
-      const s = similarity(tokens[i], tokens[j]);
-      matrix[i][j] = s;
-      matrix[j][i] = s;
+      const s = similarity(tokens[i]!, tokens[j]!);
+      matrix[i]![j] = s;
+      matrix[j]![i] = s;
     }
   const scores = pagerank(matrix);
   const k = targetSentenceCount(n, length);
