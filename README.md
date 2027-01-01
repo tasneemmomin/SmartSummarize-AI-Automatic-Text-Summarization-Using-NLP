@@ -1,10 +1,26 @@
+<div align="center">
+
 # SmartSummarize AI
 
-**Automatic Text Summarization Using NLP**
+### Automatic Text Summarization Using NLP
 
-SmartSummarize AI turns long articles, research papers, documents and study notes into short summaries, using TextRank (extractive) or a pretrained language model (abstractive).
+*Long Text. Clear Ideas. Instantly.*
 
-**Live demo:** https://pixel-craft-sum.lovable.app
+![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![TanStack](https://img.shields.io/badge/TanStack_Start-FF4154?style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+
+![TextRank](https://img.shields.io/badge/NLP-TextRank-7C3AED?style=for-the-badge)
+![pdf.js](https://img.shields.io/badge/PDF-pdf.js-B30B00?style=for-the-badge)
+![Mammoth](https://img.shields.io/badge/DOCX-Mammoth-2B579A?style=for-the-badge)
+![jsPDF](https://img.shields.io/badge/Export-jsPDF-F59E0B?style=for-the-badge)
+
+**[Live Demo](https://pixel-craft-sum.lovable.app)**
+
+</div>
 
 ![Home page](docs/screenshots/home.png)
 
