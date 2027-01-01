@@ -127,8 +127,3 @@ History stays in your browser. Extractive mode processes text locally, while abs
 - OCR for scanned PDFs
 - ROUGE-based quality evaluation
 
-## Author
-
-Tasneem Momin
-
-*Built with [Lovable](https://lovable.dev) as a student NLP project.*
